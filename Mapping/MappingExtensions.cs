@@ -51,7 +51,16 @@ public static class MappingExtensions
     
     
      
-    public static Enrollment ToEntity(this Enrollment dto)
+
+    public static EnrollmentDto ToDto(this Enrollment enrollment) => new()
+    {
+        Id = enrollment.Id,
+        EnrolledOn = enrollment.EnrolledOn,
+        StudentId = enrollment.StudentId,
+        CourseId = enrollment.CourseId
+    };
+
+    public static Enrollment ToEntity(this EnrollmentDto dto)
     {
         return new Enrollment
         {
