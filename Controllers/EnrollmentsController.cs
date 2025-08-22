@@ -27,9 +27,9 @@ public class EnrollmentsController(IEnrollmentRepository enrollmentRepository) :
     }
 
     [HttpPost("api/enrollments")]
-    public async Task<ActionResult<EnrollmentDto>> Create( [FromBody] EnrollmentDto enrollmentDto)
+    public async Task<ActionResult<EnrollmentDto>> Create([FromBody] EnrollmentCreateDto enrollmentCreateDto)
     {
-        var enrollment = await _enrollmentRepository.AddAsync(enrollmentDto.ToEntity());
+        var enrollment = await _enrollmentRepository.AddAsync(enrollmentCreateDto.ToEntity());
         return CreatedAtAction(nameof(GetById), new { id = enrollment.Id }, enrollment.ToDto());
     }
 

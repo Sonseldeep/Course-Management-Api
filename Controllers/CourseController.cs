@@ -26,9 +26,9 @@ public class CourseController(ICourseRepository courseRepository) : ControllerBa
     }
 
     [HttpPost("api/courses")]
-    public async Task<ActionResult<CourseDto>> Create( [FromBody] CourseDto courseDto)
+    public async Task<ActionResult<CourseDto>> Create([FromBody] CourseCreateDto courseCreateDto)
     {
-        var course = await courseRepository.AddAsync(courseDto.ToEntity());
+        var course = await courseRepository.AddAsync(courseCreateDto.ToEntity());
         return CreatedAtAction(nameof(GetById), new { id = course.Id }, course.ToDto());
     }
 

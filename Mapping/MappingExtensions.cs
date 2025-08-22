@@ -70,4 +70,34 @@ public static class MappingExtensions
             CourseId = dto.CourseId
         };
     }
+
+    public static Student ToEntity(this StudentCreateDto dto)
+    {
+        return new Student
+        {
+            FirstName = dto.FirstName,
+            LastName = dto.LastName,
+            DateOfBirth = dto.DateOfBirth
+        };
+    }
+
+    public static Course ToEntity(this CourseCreateDto dto)
+    {
+        return new Course
+        {
+            Title = dto.Title,
+            Description = dto.Description,
+            Credits = dto.Credits
+        };
+    }
+
+    public static Enrollment ToEntity(this EnrollmentCreateDto dto)
+    {
+        return new Enrollment
+        {
+            EnrolledOn = dto.EnrolledOn,
+            StudentId = dto.StudentId,
+            CourseId = dto.CourseId
+        };
+    }
 }

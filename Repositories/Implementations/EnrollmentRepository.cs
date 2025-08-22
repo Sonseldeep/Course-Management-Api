@@ -21,7 +21,6 @@ public class EnrollmentRepository(UniversityDbContext dbContext) : IEnrollmentRe
             .Include(e => e.Student)
             .Include(e => e.Course)
             .FirstOrDefaultAsync(e => e.Id == id);
-        ;
 
     }
 

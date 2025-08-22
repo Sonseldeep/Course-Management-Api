@@ -32,7 +32,7 @@ public class StudentRepository(UniversityDbContext dbContext) : IStudentReposito
 
     public async Task<bool> DeleteAsync(int id)
     {
-        var student = await dbContext.Students.AsNoTracking().FirstOrDefaultAsync(s => s.Id == id);
+        var student = await dbContext.Students.FindAsync(id);
         if (student is null)
         {
             return false;
