@@ -5,7 +5,7 @@ using University.Api.Repositories.Interfaces;
 
 namespace University.Api.Repositories.Implementations;
 
-public class CoureseRepository(UniversityDbContext dbContext) : ICourseRepository
+public class CourseRepository(UniversityDbContext dbContext) : ICourseRepository
 {
     public async Task<IEnumerable<Course>> GetAllAsync()
     {
