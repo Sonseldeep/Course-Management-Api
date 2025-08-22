@@ -167,3 +167,6 @@ C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSyste
 C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSystem\University.Api\obj\Debug\net9.0\ref\University.Api.dll
 C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSystem\University.Api\bin\Debug\net9.0\Scalar.AspNetCore.dll
 C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSystem\University.Api\bin\Debug\net9.0\Scalar.AspNetCore.Microsoft.dll
+C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSystem\University.Api\bin\Debug\net9.0\FluentValidation.dll
+C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSystem\University.Api\bin\Debug\net9.0\FluentValidation.AspNetCore.dll
+C:\Users\97798\Downloads\RepositoryPatternProjectAspDotNet\CourseManagementSystem\University.Api\bin\Debug\net9.0\FluentValidation.DependencyInjectionExtensions.dll
